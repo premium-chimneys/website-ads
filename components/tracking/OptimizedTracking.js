@@ -60,7 +60,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
 
       <Script
         id="agent-hq-chat"
-        src="https://agents.premiumchimneys.com/chat.js"
+        src="https://management.premiumchimneys.com/chat.js"
         strategy="lazyOnload"
         data-tenant="premium-chimneys"
       />

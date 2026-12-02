@@ -77,7 +77,7 @@ y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
           posted server-side. */}
       <Script
         id="agent-hq-chat"
-        src="https://agents.premiumchimneys.com/chat.js"
+        src="https://management.premiumchimneys.com/chat.js"
         strategy="afterInteractive"
         data-tenant="premium-chimneys"
       />
