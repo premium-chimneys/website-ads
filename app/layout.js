@@ -55,7 +55,7 @@ export default function RootLayout({ children }) {
             data-site is declared rather than read from location.hostname on
             purpose — preview deployments and the apex/www pair would otherwise
             each become their own site in the rollup and split the numbers. */}
-        <script defer src="https://agents.premiumchimneys.com/pv.js" data-site="book.premiumchimneys.com"></script>
+        <script defer src="https://management.premiumchimneys.com/pv.js" data-site="book.premiumchimneys.com"></script>
         {/* Inter Tight is self-hosted in globals.css, so there is no longer a
             Google Fonts origin to warm up. Roboto's stylesheet lived here too
             and was render-blocking on every page, but nothing sets Roboto as

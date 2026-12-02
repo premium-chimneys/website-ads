@@ -14,7 +14,7 @@ import Script from 'next/script'
 // every page load and post a fake lead for every visitor, so what is here is
 // that same call wired to the real values instead.
 //
-// Where the values come from: chat.js is served from agents.premiumchimneys.com
+// Where the values come from: chat.js is served from management.premiumchimneys.com
 // and lives in the CRM repo, not this one. It exposes no global and dispatches
 // no event, so there is nothing to subscribe to from here. What it does do is
 // POST — the running `messages` array to /api/chat-agent/message on every turn,
