@@ -19,7 +19,6 @@ with the repo — on Vercel these are set on the project instead.
 | Variable | Used for |
 | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Reading page content (public-read RLS) |
-| `PREVIEW_SECRET` | Preview access |
 
 A longer annotated copy lives in `.env.example` (local only).
 
