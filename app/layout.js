@@ -42,7 +42,7 @@ export default function RootLayout({ children }) {
             the site, OptimizedTracking for V2. A root layout cannot branch on
             the route, so giving V2 its own loading schedule meant no variant
             can inherit one from here. */}
-        <script defer src="https://cdn.serviceroot.io/capture.js" data-tenant="premium-chimneys"></script>
+        <script defer src="https://book.serviceroot.io/capture.js" data-tenant="premium-chimneys"></script>
         {/* First-party visitor counting. Served from the CRM app, like chat.js,
             so how a visit is counted is one file in one repo rather than three
             copies that drift.
