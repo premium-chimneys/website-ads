@@ -2,14 +2,14 @@
 
 import { useEffect } from 'react'
 
-const SRC = 'https://book.serviceroot.io/booking.js'
+const SRC = 'https://operations.premiumchimneys.com/booking.js'
 const TENANT = 'premium-chimneys'
 const MODE = 'popup'
 const TRIGGER = '[data-gateway-book]'
 
 // Where a visitor goes if booking.js cannot be fetched at all. This is the
 // same hosted flow the popup renders in its iframe, just as a full page.
-const FALLBACK_BASE = `https://book.serviceroot.io/book/${TENANT}`
+const FALLBACK_BASE = `https://operations.premiumchimneys.com/b/${TENANT}`
 
 // The popup forwards this page's full URL to the booking flow as ?parent_url=,
 // and the booking page reports that as the lead's source_url — which is where

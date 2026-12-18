@@ -20,7 +20,7 @@ export default function LegacyTracking() {
     <>
       <script
         async
-        src="https://book.serviceroot.io/booking.js"
+        src="https://operations.premiumchimneys.com/booking.js"
         data-tenant="premium-chimneys"
         data-mode="popup"
       ></script>
